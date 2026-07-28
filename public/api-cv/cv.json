@@ -195,6 +195,7 @@
         "FastAPI",
         "HTML",
         "Javascript",
+        "Langchain",
         "NodeJS",
         "Python 3",
         "ReactJS",
@@ -344,6 +345,7 @@
         "HTML",
         "Javascript",
         "NodeJS",
+        "PHP",
         "PostgreSQL",
         "Python 3",
         "ReactJS",
@@ -492,6 +494,7 @@
         "Javascript",
         "MySql",
         "NodeJS",
+        "PHP",
         "PostgreSQL",
         "Python 3",
         "ReactJS"
@@ -641,7 +644,8 @@
         "Javascript",
         "MJML",
         "MySql",
-        "NodeJS"
+        "NodeJS",
+        "PHP"
       ],
       "contract_type": "CDI",
       "projects": [
