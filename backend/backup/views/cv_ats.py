@@ -29,8 +29,7 @@ def export_cv_ats_frontend():
         techs = set()
         for p in projects:
             for t in p.technologies:
-                if t.online == 1:
-                    techs.add(t.name)
+                techs.add(t.name)
         works_list.append({
             "company": work.customer.name,
             "position": work.position.name if work.position else None,
