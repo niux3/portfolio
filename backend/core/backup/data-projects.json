@@ -1036,6 +1036,23 @@
       "activities_id": 25,
       "customers_id": 18,
       "location": "Paris"
+    },
+    {
+      "id": 62,
+      "name": "Lefebvre Dalloz",
+      "slug": "lefebvre-dalloz",
+      "description": "Conception et d\u00e9veloppement d'un syst\u00e8me de formation en ligne interactif pour un acteur majeur du secteur. Architecture d'un \u00e9cosyst\u00e8me d'apprentissage complet autour d'un assistant IA : navigation conversationnelle, m\u00e9moire du cursus, accompagnement personnalis\u00e9 en temps r\u00e9el, g\u00e9n\u00e9ration de quiz \u00e0 la vol\u00e9e, \u00e9valuation continue et adaptation du parcours. Syst\u00e8me pens\u00e9 pour l'\u00e9chelle et l'interactivit\u00e9.",
+      "color": "#000000",
+      "created": "2026-12-19T13:50:26.718046",
+      "modified": "2026-12-19T13:53:41.300313",
+      "online": 1,
+      "url": "https://www.lefebvre-dalloz.fr/",
+      "functions_id": 1,
+      "sort": null,
+      "year": "2026-2027",
+      "activities_id": 25,
+      "customers_id": 20,
+      "location": "Paris"
     }
   ],
   "customer": [
@@ -1086,6 +1103,10 @@
     {
       "id": 19,
       "name": "Eluv/IB Cegos"
+    },
+    {
+      "id": 20,
+      "name": "Bloomay"
     }
   ],
   "activity": [
@@ -1339,6 +1360,21 @@
       "id": 22,
       "name": "Langchain",
       "online": 0
+    },
+    {
+      "id": 23,
+      "name": "Langgraph",
+      "online": 1
+    },
+    {
+      "id": 24,
+      "name": "RAG",
+      "online": 1
+    },
+    {
+      "id": 25,
+      "name": "Typescript",
+      "online": 1
     }
   ],
   "project_technology": [
@@ -3226,6 +3262,66 @@
       "id": 385,
       "technologies_id": 22,
       "projects_id": 61
+    },
+    {
+      "id": 386,
+      "technologies_id": 1,
+      "projects_id": 62
+    },
+    {
+      "id": 387,
+      "technologies_id": 2,
+      "projects_id": 62
+    },
+    {
+      "id": 389,
+      "technologies_id": 4,
+      "projects_id": 62
+    },
+    {
+      "id": 390,
+      "technologies_id": 7,
+      "projects_id": 62
+    },
+    {
+      "id": 391,
+      "technologies_id": 9,
+      "projects_id": 62
+    },
+    {
+      "id": 392,
+      "technologies_id": 12,
+      "projects_id": 62
+    },
+    {
+      "id": 393,
+      "technologies_id": 19,
+      "projects_id": 62
+    },
+    {
+      "id": 394,
+      "technologies_id": 20,
+      "projects_id": 62
+    },
+    {
+      "id": 395,
+      "technologies_id": 22,
+      "projects_id": 62
+    },
+    {
+      "id": 396,
+      "technologies_id": 23,
+      "projects_id": 62
+    },
+    {
+      "id": 397,
+      "technologies_id": 24,
+      "projects_id": 62
+    },
+    {
+      "id": 398,
+      "technologies_id": 25,
+      "projects_id": 62
     }
   ]
 }
