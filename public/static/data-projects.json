@@ -1269,5 +1269,32 @@
       "FastAPI",
       "Langchain"
     ]
+  },
+  {
+    "id": 62,
+    "name": "Lefebvre Dalloz",
+    "slug": "lefebvre-dalloz",
+    "url": "https://www.lefebvre-dalloz.fr/",
+    "description": "Conception et d\u00e9veloppement d'un syst\u00e8me de formation en ligne interactif pour un acteur majeur du secteur. Architecture d'un \u00e9cosyst\u00e8me d'apprentissage complet autour d'un assistant IA : navigation conversationnelle, m\u00e9moire du cursus, accompagnement personnalis\u00e9 en temps r\u00e9el, g\u00e9n\u00e9ration de quiz \u00e0 la vol\u00e9e, \u00e9valuation continue et adaptation du parcours. Syst\u00e8me pens\u00e9 pour l'\u00e9chelle et l'interactivit\u00e9.",
+    "year": "2026-2027",
+    "activity_name": "formations pro",
+    "activity_icon": "fa-solid fa-graduation-cap",
+    "position": "backend/frontend",
+    "location": "Paris",
+    "customer": "Bloomay",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Python 3",
+      "Docker",
+      "PostgreSQL",
+      "ReactJS",
+      "Flask",
+      "FastAPI",
+      "Langchain",
+      "Langgraph",
+      "RAG",
+      "Typescript"
+    ]
   }
 ]
