@@ -171,6 +171,44 @@
   ],
   "work": [
     {
+      "company": "Lefebvre Dalloz",
+      "position": "Lead Développeur Fullstack",
+      "location": "Paris",
+      "startDate": "2026",
+      "endDate": "2027",
+      "summary": "Renfort équipe pour la conception et la livraison d'une plateforme IA adaptative",
+      "highlights": [
+        "Développement d'une plateforme e-learning nouvelle génération avec Assistant IA",
+        "Conception et développement d'un système de formation en ligne interactif pour un acteur majeur du secteur",
+        "Au-delà du simple chatbot, j'ai architecturé un véritable écosystème d'apprentissage :",
+        "Assistant IA intégré : Navigation conversationnelle avancée, mémoire du cursus de l'étudiant, et accompagnement personnalisé en temps réel",
+        "Contenu dynamique : Génération de quiz à la volée, évaluation continue des acquis et adaptation du parcours.",
+        "Architecture robuste : Un système complet pensé pour l'échelle et l'interactivité, digne des standards de 2026.",
+        "Pourquoi ? Armer Lefebvre Dalloz pour prendre l'avantage sur ses concurrents en offrant une expérience d'apprentissage réellement personnalisée et technologiquement supérieure. Vous cherchez à industrialiser vos propres solutions d'IA ou à transformer votre plateforme ? Discutons en"
+      ],
+      "technologies": [
+        "CSS",
+        "Docker",
+        "FastAPI",
+        "Flask",
+        "HTML",
+        "Langchain",
+        "Langgraph",
+        "PostgreSQL",
+        "Python 3",
+        "RAG",
+        "ReactJS",
+        "Typescript"
+      ],
+      "contract_type": "Freelance",
+      "projects": [
+        {
+          "name": "Lefebvre Dalloz",
+          "url": "https://www.lefebvre-dalloz.fr/"
+        }
+      ]
+    },
+    {
       "company": "Aesoweb",
       "position": "Lead Développeur Fullstack",
       "location": "Paris",
@@ -202,6 +240,45 @@
         "VueJS/NuxtJS"
       ],
       "contract_type": "Freelance",
+      "projects": [
+        {
+          "name": "Skillwalker",
+          "url": "https://skillwaker.com/fr/"
+        }
+      ]
+    },
+    {
+      "company": "Aesoweb",
+      "position": "Lead Développeur Fullstack",
+      "location": "Paris",
+      "startDate": "2025",
+      "endDate": "2026",
+      "summary": "Renfort équipe pour la conception d'une plateforme IA adaptative, backend performant, UI réactive, SSR, conforme WCAG/RGAA, optimisation LLM.",
+      "highlights": [
+        "Conception d'une plateforme d'apprentissage adaptative (Adaptive Learning) pilotée par l'IA. (Langchain),",
+        "Conception d’un backend haute performance avec Python (FastAPI & Django) pour l'orchestration de services d'IA Générative (génération de quiz, résumés dynamiques et tutorat automatisé).,",
+        "Développement d’une UI réactive sous React & Vue.js, garantissant une expérience utilisateur fluide malgré la complexité des flux de données temps réel.,",
+        "Implémentation du rendu hybride (SSR) pour assurer une indexation maximale des contenus pédagogiques par les moteurs de recherche (SEO naturel).,",
+        "Optimisation des performances et qualité du code,",
+        "Mise en conformité stricte aux normes WCAG / RGAA (Accessibilité), rendant la plateforme universellement utilisable (lecteurs d'écran, navigation clavier).,",
+        "Optimisation de la dette technique et des coûts d'infrastructure liés aux appels LLM (IA).,",
+        "Participation avec l'équipe aux choix d'architecture technique,",
+        "Intervention sur l'ensemble de la stack technique (depuis le développement d’interfaces utilisateurs jusqu'à l’implémentation d’agents IA et d’architectures backend robustes et sécurisées)"
+      ],
+      "technologies": [
+        "CSS",
+        "Django",
+        "Docker",
+        "FastAPI",
+        "HTML",
+        "Javascript",
+        "Langchain",
+        "NodeJS",
+        "Python 3",
+        "ReactJS",
+        "VueJS/NuxtJS"
+      ],
+      "contract_type": "CDI",
       "projects": [
         {
           "name": "Skillwalker",
