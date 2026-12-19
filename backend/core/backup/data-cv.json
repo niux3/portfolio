@@ -199,6 +199,32 @@
       "position_id": 3,
       "contract_type_id": 1,
       "customers_id": 17
+    },
+    {
+      "id": 13,
+      "location": "Paris",
+      "year_start": 2025,
+      "year_end": 2026,
+      "description": "- Conception d'une plateforme d'apprentissage adaptative (Adaptive Learning) pilot\u00e9e par l'IA. (Langchain),\r\n- Conception d\u2019un backend haute performance avec Python (FastAPI & Django) pour l'orchestration de services d'IA G\u00e9n\u00e9rative (g\u00e9n\u00e9ration de quiz, r\u00e9sum\u00e9s dynamiques et tutorat automatis\u00e9).,\r\n- D\u00e9veloppement d\u2019une UI r\u00e9active sous React & Vue.js, garantissant une exp\u00e9rience utilisateur fluide malgr\u00e9 la complexit\u00e9 des flux de donn\u00e9es temps r\u00e9el.,\r\n- Impl\u00e9mentation du rendu hybride (SSR) pour assurer une indexation maximale des contenus p\u00e9dagogiques par les moteurs de recherche (SEO naturel).,\r\n- Optimisation des performances et qualit\u00e9 du code,\r\n- Mise en conformit\u00e9 stricte aux normes WCAG / RGAA (Accessibilit\u00e9), rendant la plateforme universellement utilisable (lecteurs d'\u00e9cran, navigation clavier).,\r\n- Optimisation de la dette technique et des co\u00fbts d'infrastructure li\u00e9s aux appels LLM (IA).,\r\n- Participation avec l'\u00e9quipe aux choix d'architecture technique,\r\n- Intervention sur l'ensemble de la stack technique (depuis le d\u00e9veloppement d\u2019interfaces utilisateurs jusqu'\u00e0 l\u2019impl\u00e9mentation d\u2019agents IA et d\u2019architectures backend robustes et s\u00e9curis\u00e9es)",
+      "summary": "Renfort \u00e9quipe pour la conception d'une plateforme IA adaptative, backend performant, UI r\u00e9active, SSR, conforme WCAG/RGAA, optimisation LLM.",
+      "created": "2026-12-19T14:18:05.931576",
+      "updated": "2026-12-19T14:23:36.815094",
+      "position_id": 1,
+      "contract_type_id": 1,
+      "customers_id": 18
+    },
+    {
+      "id": 14,
+      "location": "Paris",
+      "year_start": 2026,
+      "year_end": 2027,
+      "description": "- D\u00e9veloppement d'une plateforme e-learning nouvelle g\u00e9n\u00e9ration avec Assistant IA\r\n- Conception et d\u00e9veloppement d'un syst\u00e8me de formation en ligne interactif pour un acteur majeur du secteur\r\n- Au-del\u00e0 du simple chatbot, j'ai architectur\u00e9 un v\u00e9ritable \u00e9cosyst\u00e8me d'apprentissage :\r\n- Assistant IA int\u00e9gr\u00e9 : Navigation conversationnelle avanc\u00e9e, m\u00e9moire du cursus de l'\u00e9tudiant, et accompagnement personnalis\u00e9 en temps r\u00e9el\r\n- Contenu dynamique : G\u00e9n\u00e9ration de quiz \u00e0 la vol\u00e9e, \u00e9valuation continue des acquis et adaptation du parcours.\r\n- Architecture robuste : Un syst\u00e8me complet pens\u00e9 pour l'\u00e9chelle et l'interactivit\u00e9, digne des standards de 2026.\r\n- Pourquoi ? Armer Lefebvre Dalloz pour prendre l'avantage sur ses concurrents en offrant une exp\u00e9rience d'apprentissage r\u00e9ellement personnalis\u00e9e et technologiquement sup\u00e9rieure. Vous cherchez \u00e0 industrialiser vos propres solutions d'IA ou \u00e0 transformer votre plateforme ? Discutons en",
+      "summary": "Renfort \u00e9quipe pour la conception et la livraison d'une plateforme IA adaptative",
+      "created": "2026-12-19T14:25:03.968949",
+      "updated": "2026-12-19T14:33:27.032830",
+      "position_id": 1,
+      "contract_type_id": 3,
+      "customers_id": 20
     }
   ]
 }
